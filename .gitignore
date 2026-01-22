@@ -1,0 +1,91 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# PyTorch
+*.pth
+*.pth.tar
+*.pt
+
+# Logs and outputs
+logs/
+*.log
+*.out
+*.err
+
+# TensorBoard
+events.out.tfevents.*
+runs/
+
+# Visualization outputs
+vis/
+*.png
+*.jpg
+*.jpeg
+*.gif
+
+# Data (don't commit large datasets)
+data/
+dataset/
+*.npy
+*.npz
+*.mat
+
+# Checkpoints and models
+checkpoint*.pth.tar
+model_best.pth.tar
+checkpoint-*.pth.tar
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+.cache/
+
+# SLURM output files
+slurm-*.out
+*.job.out
+*.job.err
+
+# Test outputs
+test_outputs/
+results/
+
+# Environment variables
+.env
+.env.local
